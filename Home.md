@@ -3,4 +3,6 @@
 
 ![GitHub release](https://img.shields.io/github/v/release/opea-project/GenAIExamples)
 
+Work in progress
+
 
